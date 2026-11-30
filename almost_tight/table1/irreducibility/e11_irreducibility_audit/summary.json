@@ -1,0 +1,128 @@
+{
+  "e": 11,
+  "C_factors": {
+    "2": 348,
+    "3": 111,
+    "5": 57,
+    "7": 28,
+    "11": 19
+  },
+  "candidate_count": 1883836,
+  "parametrization": {
+    "fixed_power_of_two": 1,
+    "bases": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "max_exponents": [
+      111,
+      57,
+      28,
+      19
+    ],
+    "residues_mod_16": [
+      2,
+      6
+    ],
+    "minimum_dimension": 34
+  },
+  "excluded_small_dimensions": [
+    {
+      "id": 0,
+      "dimension": 2,
+      "exponents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "dimension": 22,
+      "exponents": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 33640,
+      "dimension": 6,
+      "exponents": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 67280,
+      "dimension": 18,
+      "exponents": [
+        2,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "candidate_id_sha256": "63fce7a8324243fab9052d0146c0607e9f7f7f1de345293ba79b0941901c440f",
+  "P_certified": 1883836,
+  "Q_certified": 1883836,
+  "P_unresolved_or_reducible": 0,
+  "Q_unresolved_or_reducible": 0,
+  "modular_primes": [
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199,
+    211,
+    223,
+    227
+  ],
+  "modular_prime_count": 40,
+  "finite_field_factorizations": 4446,
+  "degree_loss_residues": 276,
+  "exact_factorizations": 0,
+  "exceptions": [],
+  "seconds": 9.261,
+  "flint_version": "0.9.0",
+  "proof_rule": "For each good prime, intersect attainable subset sums of modular factor degrees 1..5, counting multiplicities. Empty intersection proves irreducibility over Q."
+}

@@ -1,0 +1,31 @@
+{
+  "e": 3,
+  "python_flint_version": "0.9.0",
+  "method": "complete exact bivariate resultant; all coefficients",
+  "H_terms": 59,
+  "H_degree_d": 19,
+  "H_degree_m": 3,
+  "H_at_d_zero": "128/243",
+  "L": "6718464",
+  "L_factorization": {
+    "2": 10,
+    "3": 8
+  },
+  "C": "3538944",
+  "C_factorization": {
+    "2": 17,
+    "3": 3
+  },
+  "C_matches_table": true,
+  "candidate_count": 2,
+  "candidate_count_matches_table": true,
+  "checks": {
+    "resultant_exactly_divisible_by_d_squared": true,
+    "constant_term_correct_and_independent_of_m": true,
+    "all_scaled_coefficients_integers": true,
+    "denominator_minimal": true
+  },
+  "seconds": 0.000916,
+  "leading_m_zero_coefficient": "-1/6718464",
+  "candidate_count_confirmed_by_direct_enumeration": true
+}

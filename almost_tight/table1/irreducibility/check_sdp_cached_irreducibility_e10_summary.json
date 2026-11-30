@@ -1,0 +1,126 @@
+{
+  "e": 10,
+  "C_factorization": {
+    "2": 298,
+    "3": 103,
+    "5": 41,
+    "7": 26
+  },
+  "candidate_count": 88447,
+  "expected_candidate_count": 88447,
+  "polynomials_checked": 176894,
+  "modularly_proved_irreducible": 176894,
+  "exactly_factored_irreducible": 0,
+  "irreducible": 176894,
+  "reducible": [],
+  "unresolved": [],
+  "exact_fallbacks": [],
+  "maximum_prime_in_certificate": 191,
+  "maximum_prime_search_limit_exclusive": 2000,
+  "maximum_primes_in_one_certificate": 5,
+  "final_prime_histogram": {
+    "29": 30955,
+    "23": 12539,
+    "53": 10380,
+    "37": 22066,
+    "31": 17740,
+    "47": 13936,
+    "67": 3473,
+    "41": 15930,
+    "19": 14547,
+    "59": 6741,
+    "61": 4271,
+    "43": 13517,
+    "71": 2179,
+    "83": 641,
+    "17": 4581,
+    "127": 18,
+    "109": 69,
+    "73": 1216,
+    "107": 57,
+    "89": 472,
+    "139": 9,
+    "79": 897,
+    "97": 243,
+    "131": 13,
+    "113": 38,
+    "103": 162,
+    "101": 177,
+    "137": 13,
+    "191": 1,
+    "157": 2,
+    "149": 5,
+    "163": 1,
+    "181": 2,
+    "151": 2,
+    "167": 1
+  },
+  "modular_factorizations": 2427,
+  "cached_degree_drops": 444,
+  "cache_entries": 2871,
+  "certificate_uncompressed_sha256": "802b4e34e2b9f3e75476e3556f45762ddda5cc7908e32dbf76312572c74aadf4",
+  "certificate_file": "/workspace/scratch/c69c4080b55e/check_sdp_cached_irreducibility_e10_certificates.jsonl.gz",
+  "modular_cache_file": "/workspace/scratch/c69c4080b55e/check_sdp_cached_irreducibility_e10_modular_cache.json",
+  "coefficient_formula": "e!*(gegenbauer(e,d/2,x)+gegenbauer(e-1,d/2,x)+sign)",
+  "coefficient_recipe": [
+    [
+      10,
+      10,
+      1
+    ],
+    [
+      8,
+      9,
+      -45
+    ],
+    [
+      6,
+      8,
+      630
+    ],
+    [
+      4,
+      7,
+      -3150
+    ],
+    [
+      2,
+      6,
+      4725
+    ],
+    [
+      0,
+      5,
+      -945
+    ],
+    [
+      9,
+      9,
+      10
+    ],
+    [
+      7,
+      8,
+      -360
+    ],
+    [
+      5,
+      7,
+      3780
+    ],
+    [
+      3,
+      6,
+      -12600
+    ],
+    [
+      1,
+      5,
+      9450
+    ]
+  ],
+  "coefficient_validation": "SymPy exact comparison at d=3,6,42 for both signs",
+  "candidate_parity_validation": "Exact integer binomial parity checked at every candidate",
+  "method": "Intersection of modular factor-degree subset-sum masks at full-degree primes; exact integer factorization if unresolved",
+  "seconds": 2.484
+}

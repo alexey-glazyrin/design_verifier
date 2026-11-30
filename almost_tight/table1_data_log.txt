@@ -1,0 +1,24 @@
+[   0s] sha: the 26 SHA-256 sums of table1/irreducibility agree
+[   0s] H: e =  3: all   59 coefficients of H_e agree; C_e = 2^17 3^3, |S_e| = 2
+[   0s] H: e =  4: all  139 coefficients of H_e agree; C_e = 2^37 3^10, |S_e| = 18
+[   0s] H: e =  5: all  268 coefficients of H_e agree; C_e = 2^65 3^12 5^7, |S_e| = 156
+[   0s] H: e =  6: all  460 coefficients of H_e agree; C_e = 2^92 3^23 5^16, |S_e| = 308
+[   1s] H: e =  7: all  725 coefficients of H_e agree; C_e = 2^122 3^35 5^18 7^11, |S_e| = 4101
+[   2s] H: e =  8: all 1077 coefficients of H_e agree; C_e = 2^185 3^39 5^20 7^22, |S_e| = 48308
+[   5s] H: e =  9: all 1526 coefficients of H_e agree; C_e = 2^247 3^73 5^22 7^24, |S_e| = 85130
+[  15s] H: e = 10: all 2086 coefficients of H_e agree; C_e = 2^298 3^103 5^41 7^26, |S_e| = 88447
+[  42s] H: e = 11: all 2767 coefficients of H_e agree; C_e = 2^348 3^111 5^57 7^28 11^19, |S_e| = 1883836
+[  96s] H: e = 12: all 3583 coefficients of H_e agree; C_e = 2^430 3^140 5^61 7^30 11^34, |S_e| = 9485092
+[  96s] low: e = 3: the 4 records cover exactly S_e (2 dimensions), each is one factor of degree 3; irreducibility proved again here
+[  96s] low: e = 4: the 36 records cover exactly S_e (18 dimensions), each is one factor of degree 4; irreducibility proved again here
+[  96s] low: e = 5: the 312 records cover exactly S_e (156 dimensions), each is one factor of degree 5; irreducibility proved again here
+[  96s] low: e = 6: the 616 records cover exactly S_e (308 dimensions), each is one factor of degree 6; irreducibility proved again here
+[  97s] low: e = 7: the 8202 records cover exactly S_e (4101 dimensions), each is one factor of degree 7; irreducibility proved again here
+[  97s] low: e = 6: the 616 finite-field certificates in check_structure_e6_irreducibility.json cover exactly S_e; coefficients and factor degrees recomputed, every certificate proves irreducibility (largest prime 103)
+[ 100s] low: e = 7: the 8202 finite-field certificates in check_sdp_e7_irreducibility.json cover exactly S_e; coefficients and factor degrees recomputed, every certificate proves irreducibility (largest prime 131)
+[ 101s] 8: 2164 stored patterns recomputed; the 48308 dimensions are exactly S_e; every certificate proves that P_e and Q_e are irreducible (largest prime 151)
+[ 104s] 9: 2608 stored patterns recomputed; the 85130 dimensions are exactly S_e; every certificate proves that P_e and Q_e are irreducible (largest prime 179)
+[ 106s] 10: 2871 stored patterns recomputed; the 88447 dimensions are exactly S_e; every certificate proves that P_e and Q_e are irreducible (largest prime 191)
+[ 120s] 11: 1883836 distinct dimensions, all in S_11 (smallest 50), so the list is S_11; 4998 stored patterns recomputed; P_e and Q_e proved irreducible for every dimension with the 40 primes up to 227 (the last one needed is 227)
+[ 166s] 12: 9485092 distinct dimensions, all in S_12 (smallest 50), so the list is S_12; 12476 stored patterns recomputed; P_e and Q_e proved irreducible for every dimension with the 46 primes up to 257; the prime that completes each proof equals the stored one
+[ 166s] RESULT: ALL CHECKS PASSED (sha H low 8 9 10 11 12)

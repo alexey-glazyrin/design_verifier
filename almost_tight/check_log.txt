@@ -1,0 +1,71 @@
+e = 3
+  step 1: Res = d^2 H_e, degree of Res 21 in d and 3 in m; 22 extra evaluation points agree   [0s]
+          c_e = + 2^7 / 3^5,  L_e = 2^10 3^8
+  C_e = 2^17 3^3   (as tabulated)
+  step 2: |S_e| = 2   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 2 of 2 dimensions in S_e (at most 7 primes needed, largest 37)   [0s]
+  step 4: 3 <= d <= 9: 1 dimensions with |X_1| integral, all excluded; special cases: d=6 (only P_e proved irreducible)
+e = 4
+  step 1: Res = d^2 H_e, degree of Res 38 in d and 4 in m; 25 extra evaluation points agree   [0s]
+          c_e = + 2^14 / 4^6,  L_e = 2^35 3^10
+  C_e = 2^37 3^10   (as tabulated)
+  step 2: |S_e| = 18   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 18 of 18 dimensions in S_e (at most 14 primes needed, largest 67)   [0s]
+  step 4: 3 <= d <= 12: 6 dimensions with |X_1| integral, all excluded
+e = 5
+  step 1: Res = d^2 H_e, degree of Res 60 in d and 5 in m; 28 extra evaluation points agree   [0s]
+          c_e = + 2^23 / 5^7,  L_e = 2^42 3^12 5^14
+  C_e = 2^65 3^12 5^7   (as tabulated)
+  step 2: |S_e| = 156   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 156 of 156 dimensions in S_e (at most 17 primes needed, largest 79)   [0s]
+  step 4: 3 <= d <= 15: 3 dimensions with |X_1| integral, all excluded
+e = 6
+  step 1: Res = d^2 H_e, degree of Res 87 in d and 6 in m; 31 extra evaluation points agree   [0s]
+          c_e = + 2^34 / 6^8,  L_e = 2^66 3^31 5^16
+  C_e = 2^92 3^23 5^16   (as tabulated)
+  step 2: |S_e| = 308   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 308 of 308 dimensions in S_e (at most 22 primes needed, largest 103)   [0s]
+  step 4: 3 <= d <= 18: 4 dimensions with |X_1| integral, all excluded
+e = 7
+  step 1: Res = d^2 H_e, degree of Res 119 in d and 7 in m; 34 extra evaluation points agree   [1s]
+          c_e = + 2^47 / 7^9,  L_e = 2^75 3^35 5^18 7^20
+  C_e = 2^122 3^35 5^18 7^11   (as tabulated)
+  step 2: |S_e| = 4101   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 4101 of 4101 dimensions in S_e (at most 27 primes needed, largest 131)   [0s]
+  step 4: 3 <= d <= 21: 2 dimensions with |X_1| integral, all excluded
+e = 8
+  step 1: Res = d^2 H_e, degree of Res 156 in d and 8 in m; 37 extra evaluation points agree   [1s]
+          c_e = + 2^62 / 8^10,  L_e = 2^153 3^39 5^20 7^22
+  C_e = 2^185 3^39 5^20 7^22   (as tabulated)
+  step 2: |S_e| = 48308   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 48308 of 48308 dimensions in S_e (at most 31 primes needed, largest 151)   [1s]
+  step 4: 3 <= d <= 24: 14 dimensions with |X_1| integral, all excluded
+e = 9
+  step 1: Res = d^2 H_e, degree of Res 198 in d and 9 in m; 40 extra evaluation points agree   [4s]
+          c_e = + 2^79 / 9^11,  L_e = 2^168 3^95 5^22 7^24
+  C_e = 2^247 3^73 5^22 7^24   (as tabulated)
+  step 2: |S_e| = 85130   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 85130 of 85130 dimensions in S_e (at most 36 primes needed, largest 179)   [2s]
+  step 4: 3 <= d <= 27: 7 dimensions with |X_1| integral, all excluded; special cases: d=4 (only Q_e proved irreducible)
+e = 10
+  step 1: Res = d^2 H_e, degree of Res 245 in d and 10 in m; 43 extra evaluation points agree   [13s]
+          c_e = + 2^98 / 10^12,  L_e = 2^212 3^103 5^53 7^26
+  C_e = 2^298 3^103 5^41 7^26   (as tabulated)
+  step 2: |S_e| = 88447   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 88447 of 88447 dimensions in S_e (at most 38 primes needed, largest 191)   [3s]
+  step 4: 3 <= d <= 30: 7 dimensions with |X_1| integral, all excluded
+e = 11
+  step 1: Res = d^2 H_e, degree of Res 297 in d and 11 in m; 46 extra evaluation points agree   [30s]
+          c_e = + 2^119 / 11^13,  L_e = 2^229 3^111 5^57 7^28 11^32
+  C_e = 2^348 3^111 5^57 7^28 11^19   (as tabulated)
+  step 2: |S_e| = 1883836   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 1883836 of 1883836 dimensions in S_e (at most 44 primes needed, largest 227)   [16s]
+  step 4: 3 <= d <= 33: 3 dimensions with |X_1| integral, all excluded
+e = 12
+  step 1: Res = d^2 H_e, degree of Res 354 in d and 12 in m; 49 extra evaluation points agree   [68s]
+          c_e = + 2^142 / 12^14,  L_e = 2^316 3^154 5^61 7^30 11^34
+  C_e = 2^430 3^140 5^61 7^30 11^34   (as tabulated)
+  step 2: |S_e| = 9485092   (as tabulated)
+  step 3: P_e and Q_e proved irreducible for 9485092 of 9485092 dimensions in S_e (at most 50 primes needed, largest 257)   [54s]
+  step 4: 3 <= d <= 36: 10 dimensions with |X_1| integral, all excluded; special cases: d=4 (only P_e proved irreducible)
+RESULT: nonexistence VERIFIED for e in [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; tabulated values of C_e and |S_e| reproduced
